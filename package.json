@@ -3,6 +3,16 @@
   "version": "0.1.0",
   "private": true,
   "description": "Carom — a neon top-down paddle duel that runs entirely in the browser.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "typescript": "5.9.3",
+    "vite": "7.1.4"
+  },
   "devDependencies": {
     "playwright": "1.61.0"
   }
